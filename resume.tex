@@ -1,0 +1,156 @@
+\documentclass[a4paper,8pt]{article}
+
+\usepackage{parskip} 
+\usepackage{hologo}
+\usepackage{fontspec}
+\usepackage{newcomputermodern}
+\linespread{1.03}
+
+\RequirePackage{color}
+\usepackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[left=0.5in,right=0.5in,top=0.35in,bottom=0.35in]{geometry}
+
+\usepackage{tabularx}
+\usepackage{enumitem}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X} 
+
+\usepackage{titlesec}				
+\usepackage{multicol}
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{4pt}{4pt}
+
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontawesome5}
+\usepackage[normalem]{ulem}
+
+
+% Compact bullet spacing
+\setlist[itemize]{nosep,leftmargin=1.5em}
+
+% Custom command for dates
+\newcommand{\resdate}[1]{\textbf{\textit{\color[HTML]{371e77} #1}}}
+
+\begin{document}
+
+\pagestyle{empty} 
+
+\begin{tabularx}{\linewidth}{@{}C@{}}
+{\color[HTML]{1C033C}\fontsize{30}{34}\selectfont Suraj} \\[4pt]
+\\
+\textcolor[HTML]{371e77}{
+\href{mailto:surajthekng7@gmail.com}{\faEnvelope\ surajthekng7@gmail.com} \ $|$ \
+\faMobile\ +91-9113730080 \ $|$ \
+\faMapMarker*\ Gurugram, India
+} \\
+
+\textcolor[HTML]{371e77}{
+\href{https://github.com/iamsurajsingh}{\faGithub\ github.com/iamsurajsingh} \ $|$ \
+\href{https://linkedin.com/in/iamsuuraj}{\faLinkedin\ linkedin.com/in/iamsuuraj} \ $|$ \
+\href{https://iamsurajsingh.github.io/mypage/}{\faGlobe\ https://iamsurajsingh.github.io/mypage/}
+}
+\end{tabularx}
+\\
+
+\section{\textbf{Description}}
+
+Senior Software Engineer with 6+ years of experience building scalable, high-performance web applications using React.js, Next.js, and Node.js. Expertise in API design, performance optimization, and accessibility-compliant applications with a strong focus on scalable architectures.
+
+\section{\textbf{Skills}}
+
+\begin{multicols}{2}
+
+\textbf{Languages:} JavaScript, HTML, CSS, SQL
+
+\textbf{Frontend:} React.js, Next.js, Redux
+
+\textbf{Backend:} Node.js, Prisma, PostgreSQL
+
+\columnbreak
+
+\textbf{Testing:} Jest, RTL
+
+\textbf{Tools:} Docker, Jenkins, GitHub, Webpack, Splunk
+
+\textbf{Practices:} Micro-Frontends, WCAG, Performance
+
+\end{multicols}
+
+\section{\textbf{Work Experience}}
+
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textbf{Guardian Life, Gurugram} & \resdate{Dec 2021 -- Present} \\
+{\color[HTML]{371e77}\textbf{\textit{Engineer}}} & \\
+\end{tabularx}
+
+\begin{itemize}
+\item Led a team of five developers, managing sprint activities, mentoring juniors, and conducting code reviews to enforce best practices.
+\item Designed a plug-and-play Micro-Frontend architecture using Webpack Module Federation enabling modular scalability.
+\item Integrated GraphQL and REST APIs while collaborating with UX teams to deliver accessible and pixel-perfect features.
+\item Migrated applications from React to Next.js App Router improving SEO and boosting performance by 35\%.
+\item Reduced application load time by 40\% through bundle optimization, caching, and code splitting.
+\item Ensured WCAG 2.1 accessibility compliance across applications.
+\item Increased test coverage from 60\% to 95\% using Jest and React Testing Library.
+\end{itemize}
+
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\\
+\textbf{Tata Consultancy Services, Kolkata} & \resdate{Nov 2019 -- Nov 2021} \\
+{\color[HTML]{371e77}\textbf{\textit{System Engineer}}} & \\
+\end{tabularx}
+
+\begin{itemize}
+\item Developed reusable React.js components improving developer efficiency and reducing delivery timelines.
+\item Delivered multiple insurance-focused applications ensuring high performance and reliability.
+\item Built reusable component libraries and design systems used across projects.
+\item Collaborated with cross-functional teams under Agile methodology to ensure high quality releases.
+\item Recognized multiple times for on-time delivery of high quality feature releases.
+\item Implemented Micro-Frontend architecture adopted across multiple business units.
+\item Improved application performance by 40\% and increased test coverage by 20\%.
+\end{itemize}
+
+\section{\textbf{Project Work}}
+
+\begin{itemize}
+
+\item \textbf{Recruitment Dashboard}
+
+\vspace{2pt}
+
+Built a full-stack recruitment management platform for consultancy firms to manage hiring pipelines and candidate workflows. Implemented API caching for cost optimization.
+
+\vspace{2pt}
+
+\textbf{Stack:} React.js, Node.js, PostgreSQL, Prisma, Nodemailer
+
+\vspace{2pt}
+
+\textcolor[HTML]{371e77}{
+\href{https://recruitu.co.in}{\faLink\ Website} \ $|$ \
+\href{https://github.com/iamsurajsingh/Jira-Board-Template}{\faGithub\ Github}
+}
+
+\end{itemize}
+
+\section{\textbf{Education}}
+
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textbf{NIET Greater Noida} & \resdate{Aug 2015 -- Jun 2019} \\
+{\color[HTML]{371e77}\textbf{\textit{B.Tech in Information Technology}}} & \textit{CGPA: 7.96/10}
+\end{tabularx}
+
+\textbf{Relevant Coursework} : Data Structures, Algorithms, Databases, Operating Systems, Computer Networks
+
+\section{\textbf{Awards and Certificates}}
+
+\begin{itemize}
+
+\item \textbf{Cheers for Champions Award} – awarded for delivering a feature that reduced calls to the call center by 80\%.
+\\
+\item \textbf{High Five Award} - received the High Five Award twice for the best performer.
+
+\end{itemize}
+
+\end{document}
